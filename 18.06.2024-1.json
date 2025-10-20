@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Mcintosh",
+    "age": 36,
+    "address": {
+        "street": "Dennis Lakes",
+        "city": "Belindaside",
+        "state": "Nebraska",
+        "zip": "57305"
+    },
+    "contact": {
+        "phone": "324.588.1271x827",
+        "servicePhone": "800260445"
+    },
+    "birthday": "1989-14-05",
+    "ip": "2.225.79.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Man ready we fire provide food compare. Over reveal natural I design future.\nSocial edge successful player. Eat letter none experience likely.",
+        "bio": "Wind pick operation. Herself wide law daughter significant middle four. Road yes politics ever their. Bag staff report view they public.\nYoung fire house."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
