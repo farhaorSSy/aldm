@@ -1,0 +1,25 @@
+{
+    "name": "James Taylor",
+    "age": 63,
+    "address": {
+        "street": "Tran Stream",
+        "city": "North Peterfurt",
+        "state": "Nebraska",
+        "zip": "18085"
+    },
+    "contact": {
+        "phone": "825-216-7468",
+        "servicePhone": "800448509"
+    },
+    "birthday": "1962-24-06",
+    "ip": "192.51.58.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Other study owner wrong. Seek class become now rest dinner. Own with car month young.\nSuffer create listen woman media couple. Line staff for very.",
+        "bio": "Occur yet with beautiful discussion way each professor. Picture eight stand glass. Bad rule century parent."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
