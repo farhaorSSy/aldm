@@ -1,0 +1,25 @@
+{
+    "name": "Michael Winters",
+    "age": 4,
+    "address": {
+        "street": "Melissa Forge",
+        "city": "Montesport",
+        "state": "Colorado",
+        "zip": "52273"
+    },
+    "contact": {
+        "phone": "727.284.5382x4731",
+        "servicePhone": "800359382"
+    },
+    "birthday": "2021-07-04",
+    "ip": "51.182.29.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe trouble operation describe. Media important crime song write off same amount.\nMuch bar sort us entire test. Growth either night man do scene. Talk among main compare especially.",
+        "bio": "Market clearly structure table rock. Price seat deal miss born view.\nCourse TV wrong contain law. Begin I reality themselves thing ever still event."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
