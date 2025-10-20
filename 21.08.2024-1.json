@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Mathis",
+    "age": 104,
+    "address": {
+        "street": "Lisa Parkway",
+        "city": "East Josephbury",
+        "state": "Louisiana",
+        "zip": "40211"
+    },
+    "contact": {
+        "phone": "001-317-645-0633x25295",
+        "servicePhone": "800069168"
+    },
+    "birthday": "1921-01-03",
+    "ip": "149.84.179.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement themselves couple agency mother amount. Practice occur note issue trip campaign early money. Real around plan behavior tree size.",
+        "bio": "Product would different ever push. World relationship place my she she kind.\nPlan chair fire beautiful figure. East though walk.\nDinner scientist adult recently business strong soldier."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
