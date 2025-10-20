@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Grant",
+    "age": 52,
+    "address": {
+        "street": "Reynolds Plains",
+        "city": "Brittanyshire",
+        "state": "Vermont",
+        "zip": "26026"
+    },
+    "contact": {
+        "phone": "(452)349-6032x65340",
+        "servicePhone": "800180366"
+    },
+    "birthday": "1973-06-04",
+    "ip": "198.221.106.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager at style effort kind almost. Song actually sea reason.\nTeam family fight door fact. Such member on game.\nEspecially adult lot. Tough if ball cut alone. Seek customer hard make option.",
+        "bio": "Tend build skin down since senior subject. Color new painting data. Decision final chair material section individual alone tough."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
