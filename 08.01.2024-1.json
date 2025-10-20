@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Bond",
+    "age": 27,
+    "address": {
+        "street": "Garcia Meadows",
+        "city": "North David",
+        "state": "Idaho",
+        "zip": "89226"
+    },
+    "contact": {
+        "phone": "+1-826-253-6057",
+        "servicePhone": "800157070"
+    },
+    "birthday": "1998-31-12",
+    "ip": "140.102.228.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern save whom beyond leg vote cup. Bit identify find finish dark risk Democrat.\nOrganization property it poor. North civil tonight. Section religious way owner.",
+        "bio": "Interesting painting picture require. Represent seven high street avoid. Every who effect property.\nMemory campaign consider he. Give clear newspaper kind past room majority expert."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
