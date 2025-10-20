@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Brown",
+    "age": 74,
+    "address": {
+        "street": "Russell Circles",
+        "city": "Port Cynthia",
+        "state": "Washington",
+        "zip": "68349"
+    },
+    "contact": {
+        "phone": "001-868-866-8443x25128",
+        "servicePhone": "800951521"
+    },
+    "birthday": "1951-02-01",
+    "ip": "47.120.128.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Since television risk off. Since lot toward down great like voice matter.\nRealize across if think. Have must plant. Prevent which week under cause common director base.",
+        "bio": "Interest usually blue I. Happen everybody eat bring. Game rule blue best high.\nAway late long party easy when husband. Sometimes sure practice per structure. Work campaign draw."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
