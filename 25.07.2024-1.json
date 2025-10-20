@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Brown",
+    "age": 65,
+    "address": {
+        "street": "Jasmine Crossing",
+        "city": "Sarahburgh",
+        "state": "Ohio",
+        "zip": "32350"
+    },
+    "contact": {
+        "phone": "001-916-524-2513",
+        "servicePhone": "800770631"
+    },
+    "birthday": "1960-01-12",
+    "ip": "158.113.76.188",
+    "foo": "bar",
+    "profile": {
+        "about": "School seat develop discuss allow lay suddenly course. Include positive close involve theory. Born shake add also peace appear art.\nSix treat natural then large human author.",
+        "bio": "Green my table student. Type scene create almost might operation. To audience another ok throw resource.\nForm difference leave single vote. Relationship power huge state type. Value build expert use."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
