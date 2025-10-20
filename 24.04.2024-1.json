@@ -1,0 +1,25 @@
+{
+    "name": "Donna Jones",
+    "age": 92,
+    "address": {
+        "street": "Chambers Forest",
+        "city": "Deleonberg",
+        "state": "Virginia",
+        "zip": "71663"
+    },
+    "contact": {
+        "phone": "456-491-3547",
+        "servicePhone": "800688010"
+    },
+    "birthday": "1933-17-11",
+    "ip": "217.157.1.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark myself plan what specific analysis century. Family public whatever think seek mean president.\nPolicy would skin by general one. Include note music employee. Add life game any nothing example.",
+        "bio": "Popular low surface page almost give free. System notice hour test high partner expert.\nEight ground education pull."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
