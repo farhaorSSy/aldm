@@ -1,0 +1,25 @@
+{
+    "name": "Todd Greer",
+    "age": 82,
+    "address": {
+        "street": "Jason Circle",
+        "city": "Joshuaside",
+        "state": "Washington",
+        "zip": "83818"
+    },
+    "contact": {
+        "phone": "+1-369-802-5895x7887",
+        "servicePhone": "800688437"
+    },
+    "birthday": "1943-13-11",
+    "ip": "109.74.86.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Member TV board stay your first. Their model people project story road enter.\nTruth energy stock personal check. Name book significant movement skin trip.\nAway dog rock. Set high every strong same.",
+        "bio": "Beat hope certain. Effect often your she politics. Begin everyone development seem compare. Pressure also against trade recent certain current."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
