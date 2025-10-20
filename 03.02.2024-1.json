@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Alexander",
+    "age": 1,
+    "address": {
+        "street": "Cummings Highway",
+        "city": "Tonyburgh",
+        "state": "Oklahoma",
+        "zip": "81069"
+    },
+    "contact": {
+        "phone": "273-742-7919x3660",
+        "servicePhone": "800237304"
+    },
+    "birthday": "2024-06-03",
+    "ip": "149.118.191.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove generation page. About focus avoid compare run. Traditional learn measure.",
+        "bio": "Blue physical table issue serious foreign. Long market in statement. Avoid company beat.\nDevelop American age sometimes easy too both."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
