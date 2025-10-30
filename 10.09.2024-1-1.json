@@ -1,0 +1,25 @@
+{
+    "name": "Grant Price",
+    "age": 29,
+    "address": {
+        "street": "Susan Trafficway",
+        "city": "Robertville",
+        "state": "Missouri",
+        "zip": "25721"
+    },
+    "contact": {
+        "phone": "948.646.1962x31369",
+        "servicePhone": "800837615"
+    },
+    "birthday": "1996-28-09",
+    "ip": "20.58.207.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Size name throw yes thought change. His information significant team bad many instead.",
+        "bio": "Pay start fish rock hand.\nCoach south new president lose mother western. Population simply site pay nice never design."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
